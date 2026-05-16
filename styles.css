@@ -1,0 +1,79 @@
+/* Custom Matcha Theme Palette */
+:root {
+    --matcha-bg: #e2ecc8;      /* Ang light green background sa website mo */
+    --matcha-dark: #3d5a28;    /* Ang dark forest green na font/buttons niyo */
+    --matcha-light-card: #f9fbf4;
+}
+
+body {
+    background-color: #f4f7ed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.matcha-header {
+    background-color: var(--matcha-bg);
+    color: var(--matcha-dark);
+}
+
+.italic-sub {
+    font-style: italic;
+    color: #55753e;
+}
+
+.matcha-title {
+    color: var(--matcha-dark);
+    font-weight: 700;
+    border-bottom: 3px solid var(--matcha-bg);
+    padding-bottom: 5px;
+}
+
+.card-matcha {
+    background-color: var(--matcha-light-card);
+    border: 1px solid #d4dfb6;
+    border-left: 5px solid var(--matcha-dark); /* Kinuha natin yung design rule sa cards niyo */
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card-matcha:hover {
+    transform: translateY(-3px);
+}
+
+.item-img {
+    height: 140px;
+    object-fit: cover;
+}
+
+.btn-matcha {
+    background-color: transparent;
+    border: 2px solid var(--matcha-dark);
+    color: var(--matcha-dark);
+    font-weight: 600;
+    border-radius: 20px; /* Rounded buttons katulad ng sa landing page niyo */
+}
+
+.btn-matcha:hover {
+    background-color: var(--matcha-dark);
+    color: white;
+}
+
+.btn-pay-matcha {
+    background-color: var(--matcha-dark);
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.btn-pay-matcha:hover {
+    background-color: #2b3f1c;
+    color: white;
+}
+
+.input-custom:focus {
+    border-color: var(--matcha-dark);
+    box-shadow: 0 0 0 0.25rem rgba(61, 90, 40, 0.25);
+}
+
+.bg-matcha-dark {
+    background-color: var(--matcha-dark);
+}

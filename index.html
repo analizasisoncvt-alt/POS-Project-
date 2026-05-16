@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An-matcha</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container-fluid text-center py-4 matcha-header mb-4 rounded-bottom shadow-sm">
+        <h1 class="display-5 fw-bold m-0">An-matcha</h1>
+        <p class="lead m-0 italic-sub">Serene & Authentic Uji Tea Experience</p>
+    </div>
+
+    <div class="container-fluid px-4">
+        <div class="row">
+            
+            <div class="col-md-8 border-end">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="matcha-title m-0">Our Crafted Selections</h2>
+                    <input type="text" id="search-bar" class="form-control w-50 input-custom" placeholder="🔍 Search matcha items...">
+                </div>
+                
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3" id="menu-container" style="max-height: 650px; overflow-y: auto; padding-right: 5px;">
+                    
+                    <div class="col menu-item-card" data-name="Signature An-Latte">
+                        <div class="card h-100 card-matcha">
+                            <img src="latte.jpg" class="card-img-top item-img" alt="Signature An-Latte">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Signature An-Latte</h5>
+                                    <p class="card-text text-success fw-semibold">150 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-latte" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Signature An-Latte" data-price="150" data-input="qty-latte">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Ichigo Matcha Fusion">
+                        <div class="card h-100 card-matcha">
+                            <img src="fusion.jpg" class="card-img-top item-img" alt="Ichigo Matcha Fusion">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Ichigo Matcha Fusion</h5>
+                                    <p class="card-text text-success fw-semibold">165 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-fusion" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Ichigo Matcha Fusion" data-price="165" data-input="qty-fusion">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Uji Cloud Cold Brew">
+                        <div class="card h-100 card-matcha">
+                            <img src="coldbrew.jpg" class="card-img-top item-img" alt="Uji Cloud Cold Brew">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Uji Cloud Cold Brew</h5>
+                                    <p class="card-text text-success fw-semibold">160 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-coldbrew" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Uji Cloud Cold Brew" data-price="160" data-input="qty-coldbrew">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Mochi-Matcha Frappe">
+                        <div class="card h-100 card-matcha">
+                            <img src="frappe.jpg" class="card-img-top item-img" alt="Mochi-Matcha Frappe">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Mochi-Matcha Frappe</h5>
+                                    <p class="card-text text-success fw-semibold">175 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-frappe" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Mochi-Matcha Frappe" data-price="175" data-input="qty-frappe">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Dark Matcha Espresso">
+                        <div class="card h-100 card-matcha">
+                            <img src="espresso.jpg" class="card-img-top item-img" alt="Dark Matcha Espresso">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Dark Matcha Espresso</h5>
+                                    <p class="card-text text-success fw-semibold">155 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-espresso" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Dark Matcha Espresso" data-price="155" data-input="qty-espresso">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Hojicha-Matcha Twist">
+                        <div class="card h-100 card-matcha">
+                            <img src="twist.jpg" class="card-img-top item-img" alt="Hojicha-Matcha Twist">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Hojicha-Matcha Twist</h5>
+                                    <p class="card-text text-success fw-semibold">160 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-twist" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Hojicha-Matcha Twist" data-price="160" data-input="qty-twist">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Matcha Oat-Milk Zen">
+                        <div class="card h-100 card-matcha">
+                            <img src="oatmilk.jpg" class="card-img-top item-img" alt="Matcha Oat-Milk Zen">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Matcha Oat-Milk Zen</h5>
+                                    <p class="card-text text-success fw-semibold">170 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-oatmilk" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Matcha Oat-Milk Zen" data-price="170" data-input="qty-oatmilk">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col menu-item-card" data-name="Green Velvet Cheesecake">
+                        <div class="card h-100 card-matcha">
+                            <img src="cheesecake.jpg" class="card-img-top item-img" alt="Green Velvet Cheesecake">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold fs-6">Green Velvet Cheesecake</h5>
+                                    <p class="card-text text-success fw-semibold">180 PHP</p>
+                                </div>
+                                <div>
+                                    <input type="number" id="qty-cheesecake" class="form-control mb-2 input-custom" min="1" value="1">
+                                    <button class="btn btn-matcha w-100 btn-add" data-name="Green Velvet Cheesecake" data-price="180" data-input="qty-cheesecake">Add to order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4 ps-4">
+                <h2 class="matcha-title mb-4">Ordered Items</h2>
+                
+                <div id="order-list" class="bg-white p-2 rounded border mb-3" style="min-height: 250px; max-height: 400px; overflow-y: auto;">
+                    <p class="text-muted text-center py-5" id="empty-msg">No items added yet.</p>
+                </div>
+
+                <hr>
+                
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 class="m-0 fw-bold text-dark">Total Amount:</h4>
+                    <h3 class="m-0 fw-bold text-success"><span id="total-amount">0</span> PHP</h3>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="cash-tendered" class="form-label fw-semibold">Cash Tendered (PHP):</label>
+                    <input type="number" id="cash-tendered" class="form-control input-custom" placeholder="0.00">
+                </div>
+                <button id="btn-pay" class="btn btn-pay-matcha w-100 fw-bold">Pay & Print Receipt</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal fade" id="receiptModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-matcha-dark text-white">
+                    <h5 class="modal-title fw-bold">An-matcha Official Receipt</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="receipt-body">
+                    </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success" onclick="window.print()">Print</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
